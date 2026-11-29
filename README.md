@@ -1,7 +1,8 @@
-#### Analyzed 10,000 purchase orders using SQL to identify losses from damaged goods, short deliveries, and quality failures across carriers, shipping modes, warehouses, suppliers, products, and categories, and built an interactive Power BI dashboard to visualize the findings.
-#### The goal was to practice the full analyst workflow: understand a business problem, ask the right questions, write SQL to answer them
+## Supply Chain Damage and Quality Analysis
+Analyzed 10,000 purchase orders using SQL to identify losses from damaged goods, short deliveries, and quality failures across carriers, shipping modes, warehouses, suppliers, products, and categories, and built an interactive Power BI dashboard to visualize the findings.
+The goal was to practice the full analyst workflow: understand a business problem, ask the right questions, write SQL to answer them
 
-# BUSSINESS QUESTION AND SQL INSIGHTS
+## Business Question and SQL Insights 
 
 #### Which carrier causes the most damage?
 Delhivery recorded the highest damaged units (8,136), followed by VRL Logistics and Blue Dart Surface.
