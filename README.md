@@ -3,6 +3,8 @@
 ![SQL](https://img.shields.io/badge/SQL-Analysis-blue)
 ![Power BI](https://img.shields.io/badge/Power%20BI-Dashboard-yellow)
 
+![Power BI Dashboard](https://github.com/rtrahulthapa9-byte/Supply-Chain-Damage-and-Quality-Analysis/blob/ff3fa6884f25ca752f746af1c72760c98ff7294a/Dataset/Dasboard.png)
+
 ## 📌 Project Overview
 
 This project was developed using **Power BI** and **SQL** to analyze supply chain data, focusing on product defects, quality issues, and on-time delivery performance. The analysis covered carrier and shipping mode performance based on On Time and Late deliveries, the amount spent on products, product quality (Pass and Fail), and defective products received.
