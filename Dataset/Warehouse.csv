@@ -1,0 +1,11 @@
+﻿Warehouse ID,Warehouse Name,City,State,Region,Capacity (Units)
+WH01,Kolkata Hub,Kolkata,West Bengal,East,85000
+WH02,Mumbai Central DC,Mumbai,Maharashtra,West,120000
+WH03,Delhi NCR DC,Gurugram,Haryana,North,110000
+WH04,Chennai Port DC,Chennai,Tamil Nadu,South,95000
+WH05,Bengaluru Tech DC,Bengaluru,Karnataka,South,90000
+WH06,Hyderabad DC,Hyderabad,Telangana,South,80000
+WH07,Ahmedabad DC,Ahmedabad,Gujarat,West,70000
+WH08,Pune DC,Pune,Maharashtra,West,65000
+WH09,Guwahati DC,Guwahati,Assam,East,40000
+WH10,Jaipur DC,Jaipur,Rajasthan,North,55000

@@ -1,0 +1,41 @@
+﻿Product ID,Product Name,Category,Supplier ID,Std Unit Cost (INR),Reorder Level (Units),Unit Weight (kg)
+P1001,LED Bulb 9W,Electronics,SUP001,72,500,0.08
+P1002,Mobile Charger 20W,Electronics,SUP002,285,300,0.15
+P1003,USB-C Cable 1m,Electronics,SUP002,95,600,0.05
+P1004,Wireless Mouse,Electronics,SUP003,340,250,0.12
+P1005,Bluetooth Speaker,Electronics,SUP003,1150,150,0.45
+P1006,Power Bank 10000mAh,Electronics,SUP002,780,200,0.28
+P1007,Basmati Rice 5kg,Grocery,SUP004,410,400,5.1
+P1008,Sunflower Oil 1L,Grocery,SUP004,138,500,0.95
+P1009,Tea Powder 500g,Grocery,SUP011,215,350,0.52
+P1010,Turmeric Powder 200g,Grocery,SUP011,58,450,0.21
+P1011,Corrugated Box Medium,Packaging,SUP005,22,2000,0.35
+P1012,Bubble Wrap Roll,Packaging,SUP005,310,200,1.2
+P1013,Packing Tape 48mm,Packaging,SUP016,38,1200,0.2
+P1014,Cotton T-Shirt,Apparel,SUP006,165,600,0.22
+P1015,Denim Jeans,Apparel,SUP007,520,300,0.7
+P1016,Formal Shirt,Apparel,SUP006,290,350,0.25
+P1017,Thermal Innerwear Set,Apparel,SUP013,230,300,0.3
+P1018,Running Shoes,Footwear,SUP008,890,200,0.85
+P1019,Casual Sandals,Footwear,SUP008,245,350,0.4
+P1020,Brake Pad Set,Automotive,SUP009,620,180,1.6
+P1021,Engine Oil 1L,Automotive,SUP009,385,400,0.9
+P1022,Car Floor Mat,Automotive,SUP020,540,150,2.1
+P1023,Bike Helmet,Automotive,SUP020,720,160,1.1
+P1024,Cordless Drill,Industrial,SUP010,1850,80,1.8
+P1025,Safety Gloves Pair,Industrial,SUP010,85,700,0.15
+P1026,Bearing 6204,Industrial,SUP012,190,500,0.12
+P1027,Hydraulic Pump,Industrial,SUP017,9400,25,12.5
+P1028,Paracetamol 500mg (Strip of 15),Pharma,SUP014,14,3000,0.02
+P1029,Hand Sanitizer 500ml,Pharma,SUP014,125,600,0.55
+P1030,Surgical Mask Box (50),Pharma,SUP014,95,800,0.3
+P1031,Steel Water Bottle 1L,Home & Kitchen,SUP019,260,350,0.4
+P1032,Non-stick Frying Pan,Home & Kitchen,SUP019,480,200,0.9
+P1033,Plastic Storage Container Set,Home & Kitchen,SUP016,330,300,1.3
+P1034,A4 Copier Paper Ream,Stationery,SUP018,235,900,2.5
+P1035,Ball Pen Box (50),Stationery,SUP018,190,500,0.4
+P1036,Spiral Notebook (Pack of 6),Stationery,SUP018,170,600,1.1
+P1037,LED Tube Light 20W,Electronics,SUP001,155,450,0.25
+P1038,Extension Board 4-Socket,Electronics,SUP001,260,300,0.6
+P1039,Industrial Safety Shoes,Industrial,SUP010,1150,120,1.4
+P1040,Detergent Powder 2kg,Grocery,SUP004,265,450,2.1

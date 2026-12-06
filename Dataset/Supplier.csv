@@ -1,0 +1,21 @@
+﻿Supplier ID,Supplier Name,Country,Supplier Type,Rating (1-5),Std Lead Time (Days),Payment Terms
+SUP001,Bharat Electro Components,India,Domestic,4.4,7,Net 30
+SUP002,Shenzhen Brightline Electronics,China,International,4.1,21,Net 45
+SUP003,Taiwan MicroTech Ltd,Taiwan,International,4.6,18,Net 45
+SUP004,Sunrise FMCG Distributors,India,Domestic,4.2,5,Net 15
+SUP005,Gujarat Packaging Industries,India,Domestic,4,6,Net 30
+SUP006,Tirupur Textile Mills,India,Domestic,4.3,10,Net 30
+SUP007,Dhaka Garments Export,Bangladesh,International,3.8,14,Net 45
+SUP008,Vietnam Footwear Co,Vietnam,International,4,20,Net 60
+SUP009,Korea AutoParts Corp,South Korea,International,4.5,22,Net 60
+SUP010,Pune Precision Tools,India,Domestic,4.5,8,Net 30
+SUP011,Kerala Spice & Foods,India,Domestic,4.2,6,Net 15
+SUP012,Hamburg Industrial Supplies,Germany,International,4.7,25,Net 60
+SUP013,Ludhiana Hosiery Works,India,Domestic,3.9,9,Net 30
+SUP014,Mumbai Pharma Labs,India,Domestic,4.6,7,Net 30
+SUP015,Dubai Trading FZE,UAE,International,3.9,12,Net 30
+SUP016,Chennai Plastics Pvt Ltd,India,Domestic,4.1,5,Net 30
+SUP017,Osaka Machinery Works,Japan,International,4.8,24,Net 60
+SUP018,Kolkata Paper & Stationery,India,Domestic,4,4,Net 15
+SUP019,Bangkok Home Goods,Thailand,International,4,16,Net 45
+SUP020,Delhi Auto Accessories,India,Domestic,3.8,6,Net 30
